@@ -24,5 +24,5 @@ jobs:
           context: .
           push: true
           tags: |
-            ghcr.io/${{ github.repository_owner }}/pii-gateway:latest
-            ghcr.io/${{ github.repository_owner }}/pii-gateway:${{ github.run_number }}
+            ghcr.io/hroijdonk/pii-gateway:latest
+            ghcr.io/hroijdonk/pii-gateway:${{ github.run_number }}
